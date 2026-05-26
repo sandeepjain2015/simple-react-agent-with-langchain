@@ -17,3 +17,8 @@ def get_llm():
         model="deepseek-chat",
         temperature=0
     )
+
+@tool
+def weather(city: str):
+    """Get weather of a city."""
+    return f"The weather in {city} is sunny ☀️"
